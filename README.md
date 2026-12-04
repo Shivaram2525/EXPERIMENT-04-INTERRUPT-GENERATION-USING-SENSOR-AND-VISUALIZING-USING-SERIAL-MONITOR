@@ -1,8 +1,8 @@
 # EXPERIMENT-04-INTERRUPT-GENERATION-USING-SENSOR-AND-VISUALIZING-USING-SERIAL-MONITOR
 
-###  DATE : 04-12-2026
-###  NAME : Shivaram M.
-###  ROLL NO : 212223040195
+##  DATE : 04-12-2026
+##  NAME : Shivaram M.
+##  ROLL NO : 212223040195
 
 ### Aim:
 To Interface a IR Sensor to digital port of iot development board  and generate an interrupt and visualize on the serial monitor 
